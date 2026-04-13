@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./AadharForm.css">
+    
+</head>
+<body>
+    <center><h1>Online Aadhaar Application Form</h1></center>
+    <p><b>***Please fill the below form using Capital letters only.</b></p>
+
+    <fieldset>
+        
+    <form action="AadhaarRegistrationForm.py">
+        
+        <p><input type="radio" name="Resident" value="RI" required> Resident Indian* 
+        <input type="radio" name="Resident" value="NRI" required> Non-Resident Indian** </p>
+
+        <p> Photo of the Applicant: <input type="file" required name="Photo" ></p>
+
+        <p> Name (as per POI / POR document): <input type="text" name="name" required> </p>
+
+        <p> Birth Registration Number (as per the Birth Certificate with Name): <input type="text" name="BirthReg" required> </p>
+
+        <p>Gender: <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female 
+                <input type="radio" name="gender" value="transgender"> Transgender </p>
+
+        <p>Age: <input type="number" name="age"> Yrs Or Date of Birth: <input type="date" name="dob"> </p>
+
+
+        <p>HOF based enrolment: Father and Mother's Aadhar numbers are mandatory and Aadhar authentication by one of the parents is required </p> 
+        <p> Mother's Name: <input type="text" name="motherName required">  
+        Mother's Aadhar Number: <input type="tel" name="motherAadharNo" minlength="12" maxlength="12" required></p>
+        <p>Father's Name: <input type="text" name="fatherName"> 
+        Father's Aadhar Number: <input type="tel" name="fatherAadharNo" minlength="12" maxlength="12" required></p>
+
+        <p>In case both of the parents are not available, guardian shall authenticate and must furnish details of Aadhar numbers wherever available. Aadhar authentication by the guardian is required.</p>
+        <p>In case both of the parents are not available, reason thereof: <textarea rows="5" cols="150" name="reason" ></textarea></p>
+
+        <p>Guardian's Name: <input type="text" name="guardianName"> 
+        Guardian's Aadhar No:  <input type="tel" name="guardianAadharNo" minlength="12" maxlength="12" ></p>
+
+        <ol type="a">
+            <p> <li> POR & DOB: Birth certificate (with name) issued by Competent Authority. Birth certificate with name as "Baby of ......." is not allowed</li>
+            Choose a Document: <input type="file" name="PorDocument"></p>
+
+            <p><li>POI/POR & DOB: <i><b>Passport</b></i> <input type="radio" name="PoiPordocument">
+               <i><b> Any POR document as per list</b></i> <input type="radio" name="PoiPordocument" ></li> 
+            Name of Document: <input type="text" name="PoiPordocumentName"> 
+            Passport Number: <input type="tel" name="PassportNumber"> 
+            Choose a Document: <input type="file" name="PoiPorDocument"></p>
+        </ol>
+
+        <p> <b>Document Based Enrolment: If HOF/ Guardian is not available and write names of document produced as</b> </p>
+        <p>POI (Proof of Identity): <input type="text" name="PoiDocName"></p>
+
+        <p>POA (Proof of Address): <input type="text" name="PoaDocName"></p>
+
+        <p>DOB (Date of Birth): <input type="date" name="DobDocName"></p>
+
+        <table border="" >
+            <tr>
+                <td colspan="3">Address: C/O (Name optional)  <input type="text" name="c/oName"> </td>
+            </tr>
+            <tr>
+                <td>House No. /BLDG / Apt: <input type="tel" name="HouseNO"></td>
+                <td>Street / Road / Lane: <input type="text" name="StreetName"> </td>
+                <td>Landmark: <input type="text" name="Landmark"> &nbsp; Ward No: <input type="text" name="WardNo"></td>
+            </tr>
+            <tr>
+                <td>Area / Locality / Sector: <input type="text" name="AreaName"></td>
+                <td>Village / Town / City: <input type="text" name="VillageName"></td>
+                <td>Post Office*: <input type="text" name="PostOffice" required></td>
+            </tr>
+            <tr>
+                <td>District: <input type="text" name="district"></td>
+                <td>Sub-District: <input type="text" name="SubDistrict"></td>
+                <td>State: <input type="text" name="State"> </td>
+            </tr>
+            <tr>
+                <td>Email: <input type="email" name="email"></td>
+                <td>Mobile: <input type="tel"  name="mobile" required maxlength="10" minlength="10"></td>
+                <td>Pin Code*: <input type="tel" name="pincode" maxlength="6" minlength="6"></td>
+            </tr>
+        </table>
+
+        <ol>
+            <p><li><input type="checkbox" name="rule1" required>I hereby give my consent for sharing information of the child/ward and supporting documents with government agencies for the purpose of verification of information as a prerequisite for generation of Aadhaar.</li></p>
+            <p><li><input type="checkbox" name="rule2" required>I understand that identity information of the child/ward (except core biometric) may be provided only with consent of parent/guardian during authentication or as per the provisions of the Aadhaar Act and Its regulations. The child/ward has a right to access his/her identity information following the procedure laid down by UIDAI.</li></p>
+            <p><li><input type="checkbox" name="rule3"required>I hereby confirm that the information / documents submitted are correct to the best of my knowledge and belief and at any point of time if any of the said information is found to be incorrect/fradulent/false legal action may be initiated against me, as per the provisions of Aadhaar Act, 2016 (18 of 2016) and, Regulations framed there under and other applicable Acts and Rules, etc. </li></p>
+            
+        </ol>
+
+        <p>Upload Signature of the Applicant: <input type="file" name="Signature" required></p>
+        <p>If applicant age is between 5 to 18, then <b>Upload Signature of the Parent/Guardian</b>: <input type="file" name="ParentSignature"></p>
+
+        <center><button type="submit"><b>Submit the Application</b></button></center>
+        
+
+
+    </form>
+    </fieldset>
+
+</body>
+</html>

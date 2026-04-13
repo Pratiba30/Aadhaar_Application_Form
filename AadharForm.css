@@ -1,0 +1,51 @@
+*{
+    padding: 5px;
+    margin: 5px;
+}
+
+body{
+    background-color: rgba(251, 69, 69, 0.552);
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: underline solid;
+}
+
+fieldset{
+   
+    background-color: rgb(225, 129, 129);
+    box-shadow: 2px 2px black 2px;
+}
+
+form{
+    background-color: rgb(223, 196, 196);
+ 
+}
+
+form li{
+    margin-left: 20px;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: underline solid;
+}
+
+form input, select, textarea{
+    border: rgb(203, 147, 147) solid 0.5px;
+    border-radius: 5px;
+    
+}
+
+form button{
+    padding: 10px;
+    border: 0.5px rgb(221, 220, 220) solid;
+    border-radius: 10px;
+    box-shadow: 3px 3px gray;
+    font-size: large;
+    font-weight: bolder;
+    background-color: rgb(241, 142, 142);
+
+}
+
